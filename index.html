@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Contact Me</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="logo">MyTask</div>
+        <nav>
+            <a href="#">Menu</a>
+            <a href="#">Services</a>
+            <a href="#">Contact</a>
+            <a href="#">About Us</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-left">
+            <h1>Contact Me</h1>
+            <p>
+               Hi! Welcome to my page. This is my <b>Landing Page</b> with contact form. Click below to start.           </p>
+            <a href="#contact" class="btn">Get Started</a>
+        </div>
+
+        <div class="hero-right">
+            <img src="https://img.freepik.com/free-vector/customer-support-illustration_23-2148887720.jpg"
+                 alt="Support Illustration">
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section" id="contact">
+        <h2>Get in Touch</h2>
+
+        <form action="http://localhost:8080/contact" method="post" class="contact-form">
+            <input type="text" name="name" placeholder="Your Name" required>
+            <input type="email" name="email" placeholder="Your Email" required>
+            <textarea name="message" placeholder="Your Message" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Internship Project | Designed with ❤️</p>
+    </footer>
+
+</body>
+</html>

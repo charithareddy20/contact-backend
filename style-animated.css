@@ -1,0 +1,60 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Hero */
+.hero {
+    height: 100vh;
+    background: linear-gradient(135deg, #ffecd2, #fcb69f);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    color: #2d2d2d;
+}
+
+.hero p {
+    margin: 15px 0 25px;
+    font-size: 1.2rem;
+    color: #555;
+}
+
+.btn {
+    padding: 14px 30px;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: white;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+/* Form Section */
+.form-section {
+    background: linear-gradient(135deg, #89f7fe, #66a6ff);
+    padding: 80px 20px;
+}
+
+.form-wrapper {
+    max-width: 900px;
+    margin: auto;
+    background: white;
+    border-radius: 20px;
+    padding: 30px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+}
+
+/* Footer */
+footer {
+    background: #1f1f1f;
+    color: #ccc;
+    text-align: center;
+    padding: 16px;
+}
